@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+
+# Editors, operating system, Office lock files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Kept on this computer only: quick test runs, logs (logs hold local folder paths)
+_local/
+/logs/
+/results/*_limit*/
+/results/**/*.log
+
+# Simulated inputs: about 26,000 files, 1 GB (see data/README.md)
+/data/simulated/
+
+# One row per fit, up to 34 MB each. Recreate with main.py (simulations) or the
+# legacy runners (archive). Summary tables, figures and the real-data results are kept.
+/results/*/Inputs_*/*_results.csv
+/results/*/Inputs_*/*_errors.csv
+/results/archive/*/*_results_*.csv
+/results/archive/*/*_errors_*.csv
+
+# Every MCMC draw of the real-data fits (recreate with main.py -r)
+/results/real/*/*_chains.npz
+
+# Archives made by run_all.sh
+/results_*.tar.gz
+/logs.tar.gz

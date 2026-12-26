@@ -1,0 +1,6 @@
+numpy>=1.22
+pandas>=1.5
+openpyxl>=3.0
+matplotlib>=3.5
+pytest>=7.0
+# optional, makes NUTS many times faster:  pip install numba

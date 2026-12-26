@@ -1,0 +1,10 @@
+{
+  "method": "nuts",
+  "iterations": 10000,
+  "burn_in": 0.4,
+  "chains": 2,
+  "seed": 20261213,
+  "strong_q": "mle",
+  "track_length_km": 10.0,
+  "nuts_backend": "numba"
+}
